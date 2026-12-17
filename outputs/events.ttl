@@ -8,32 +8,32 @@ event:e009429 a schema:Event;
   schema:startDate "2027-09-14T19:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-09-14T18:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b91961;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b91962, _:e79ea7a0cbd641c891ac667fa13b91964;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b91963;
+  schema:offers _:6a35fdf51db54e4780ca931123804c811;
+  schema:performer _:6a35fdf51db54e4780ca931123804c812, _:6a35fdf51db54e4780ca931123804c814;
+  schema:image _:6a35fdf51db54e4780ca931123804c813;
   schema:keywords "Metal";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/megadeth?code=e009429> .
 
-_:e79ea7a0cbd641c891ac667fa13b91961 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c811 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/3100656BACAD57FE?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b91962 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c812 a schema:PerformingGroup;
   schema:name "Megadeth";
   schema:sameAs <https://www.youtube.com/embed/-E4O5VlRYOY>, <https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf> .
 
-_:e79ea7a0cbd641c891ac667fa13b91963 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c813 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
   schema:disambiguatingDescription "Image of Megadeth, sourced from evenko.ca";
   schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
 
-_:e79ea7a0cbd641c891ac667fa13b91964 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c814 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b91965 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c815 .
 
-_:e79ea7a0cbd641c891ac667fa13b91965 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c815 a schema:PerformingGroup;
   schema:name "Anthrax and Kerry King" .
 
 event:e009341 a schema:Event;
@@ -41,40 +41,40 @@ event:e009341 a schema:Event;
   schema:startDate "2027-04-06T19:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-04-06T18:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b91966;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b91967, _:e79ea7a0cbd641c891ac667fa13b91969,
-    _:e79ea7a0cbd641c891ac667fa13b919611;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b91968;
+  schema:offers _:6a35fdf51db54e4780ca931123804c816;
+  schema:performer _:6a35fdf51db54e4780ca931123804c817, _:6a35fdf51db54e4780ca931123804c819,
+    _:6a35fdf51db54e4780ca931123804c8111;
+  schema:image _:6a35fdf51db54e4780ca931123804c818;
   schema:keywords "Alternative", "Metal", "Rock";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/the-plot-in-you?code=e009341> .
 
-_:e79ea7a0cbd641c891ac667fa13b91966 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c816 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006557D705C408?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b91967 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c817 a schema:PerformingGroup;
   schema:name "The Plot in You";
   schema:sameAs <https://www.youtube.com/embed/sqnR8MnUD1w>, <https://open.spotify.com/artist/1cJ5tVoeAEFcZBAwSZ0CtF> .
 
-_:e79ea7a0cbd641c891ac667fa13b91968 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c818 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
   schema:disambiguatingDescription "Image of The Plot In You, sourced from evenko.ca";
   schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
 
-_:e79ea7a0cbd641c891ac667fa13b91969 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c819 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919610 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8110 .
 
-_:e79ea7a0cbd641c891ac667fa13b919610 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8110 a schema:PerformingGroup;
   schema:name "Devil Wears Prada " .
 
-_:e79ea7a0cbd641c891ac667fa13b919611 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c8111 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919612 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8112 .
 
-_:e79ea7a0cbd641c891ac667fa13b919612 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8112 a schema:PerformingGroup;
   schema:name "156/Silence" .
 
 event:e009336 a schema:Event;
@@ -82,25 +82,48 @@ event:e009336 a schema:Event;
   schema:startDate "2027-02-13T19:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2027-02-13T18:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919613;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919614;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919615;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8113;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8114;
+  schema:image _:6a35fdf51db54e4780ca931123804c8115;
   schema:keywords "Metal";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/meshuggah?code=e009336> .
 
-_:e79ea7a0cbd641c891ac667fa13b919613 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8113 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006554FFA9E421?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919614 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8114 a schema:PerformingGroup;
   schema:name "Meshuggah";
   schema:sameAs <https://www.youtube.com/embed/OyWbQwK65Qc>, <https://open.spotify.com/artist/3ggwAqZD3lyT2sbovlmfQY> .
 
-_:e79ea7a0cbd641c891ac667fa13b919615 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8115 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/2xaMBiuJSP14qRL05jKlAQ/3d923af03580beee7b482e413d8fb29a/meshuggah_2027.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
   schema:disambiguatingDescription "Image of Meshuggah, sourced from evenko.ca";
+  schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
+
+event:e009737 a schema:Event;
+  schema:name "Stars on Ice";
+  schema:startDate "2027-04-27T19:00:00.000-04:00"^^xsd:dateTime;
+  schema:doorTime "2027-04-27T18:00:00.000-04:00"^^xsd:dateTime;
+  schema:location <http://kg.artsdata.ca/resource/K11-240>;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8116;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8117;
+  schema:image _:6a35fdf51db54e4780ca931123804c8118;
+  schema:url <https://evenko.ca/en/events/place-bell/stars-on-ice?code=e009737> .
+
+_:6a35fdf51db54e4780ca931123804c8116 a schema:Offer;
+  schema:url <https://www.ticketmaster.ca/event/3100657BAB207389?lang=en-ca&brand=placebell> .
+
+_:6a35fdf51db54e4780ca931123804c8117 a schema:PerformingGroup;
+  schema:name "Stars On Ice" .
+
+_:6a35fdf51db54e4780ca931123804c8118 a schema:ImageObject;
+  schema:url <https://images.ctfassets.net/3yxl57nu0yl4/dQRfji73Gt0VnuB6S3pyz/dbde60d6d0ed83f015a5ab13972cbda3/etoiles_sur_glace_2027.jpg>;
+  schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
+    "© Copyright source: evenko 2024. Tous droits réservés."@fr;
+  schema:disambiguatingDescription "Image of Stars on Ice, sourced from evenko.ca";
   schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
 
 event:e009690 a schema:Event;
@@ -108,21 +131,21 @@ event:e009690 a schema:Event;
   schema:startDate "2027-06-09T20:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-06-09T19:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919616;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919617;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919618;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8119;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8120;
+  schema:image _:6a35fdf51db54e4780ca931123804c8121;
   schema:keywords "Latin", "Pop";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/manuel-turizo?code=e009690> .
 
-_:e79ea7a0cbd641c891ac667fa13b919616 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8119 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006582A5D95355?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919617 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8120 a schema:PerformingGroup;
   schema:name "Manuel Turizo";
   schema:sameAs <https://www.youtube.com/embed/s0_oaWXa6R0>, <https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B> .
 
-_:e79ea7a0cbd641c891ac667fa13b919618 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8121 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/3QB7vLFOcgRlcqOcJof77i/1d38fab2904c9b9a8b54b5338e8696fb/PB-270609-ManuelTurizo-Web-Visuels-RS-680x473-EN.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -134,41 +157,41 @@ event:e009669 a schema:Event;
   schema:startDate "2027-04-15T19:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-04-15T18:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919619;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919620, _:e79ea7a0cbd641c891ac667fa13b919622,
-    _:e79ea7a0cbd641c891ac667fa13b919624;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919621;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8122;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8123, _:6a35fdf51db54e4780ca931123804c8125,
+    _:6a35fdf51db54e4780ca931123804c8127;
+  schema:image _:6a35fdf51db54e4780ca931123804c8124;
   schema:keywords "Country", "Rock";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/treaty-oak-revival?code=e009669> .
 
-_:e79ea7a0cbd641c891ac667fa13b919619 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8122 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006581E95B96C0?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919620 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8123 a schema:PerformingGroup;
   schema:name "Treaty Oak Revival";
   schema:sameAs <https://www.youtube.com/embed/n4oqo8H6UnM>, <https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV> .
 
-_:e79ea7a0cbd641c891ac667fa13b919621 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8124 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
   schema:disambiguatingDescription "Image of Treaty Oak Revival, sourced from evenko.ca";
   schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
 
-_:e79ea7a0cbd641c891ac667fa13b919622 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c8125 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919623 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8126 .
 
-_:e79ea7a0cbd641c891ac667fa13b919623 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8126 a schema:PerformingGroup;
   schema:name "Avery Anna";
   schema:sameAs <https://www.youtube.com/embed/VG6vjtzTOyo>, <https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D%09> .
 
-_:e79ea7a0cbd641c891ac667fa13b919624 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c8127 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919625 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8128 .
 
-_:e79ea7a0cbd641c891ac667fa13b919625 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8128 a schema:PerformingGroup;
   schema:name "Gannon Fremin & CCREV" .
 
 event:e009482 a schema:Event;
@@ -176,21 +199,21 @@ event:e009482 a schema:Event;
   schema:startDate "2027-08-09T20:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-08-09T19:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919626;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919627;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919628;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8129;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8130;
+  schema:image _:6a35fdf51db54e4780ca931123804c8131;
   schema:keywords "Rock";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/the-doobie-brothers?code=e009482> .
 
-_:e79ea7a0cbd641c891ac667fa13b919626 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8129 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006572D3F7C864?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919627 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8130 a schema:PerformingGroup;
   schema:name "The Doobie Brothers";
   schema:sameAs <https://www.youtube.com/embed/2rtwH-MlyeE>, <https://open.spotify.com/artist/39T6qqI0jDtSWWioX8eGJz> .
 
-_:e79ea7a0cbd641c891ac667fa13b919628 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8131 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/3IheA2ZfFkJIq66FMXRTLO/9e0f8ae836c3a45cc9efd477f82a0a2b/PB-270809-TheDoobieBrothers-Web-Visuels-RS-680x473.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -202,18 +225,18 @@ event:e009478 a schema:Event;
   schema:startDate "2026-12-20T19:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-20T18:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919629;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919630;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919631;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8132;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8133;
+  schema:image _:6a35fdf51db54e4780ca931123804c8134;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e009478> .
 
-_:e79ea7a0cbd641c891ac667fa13b919629 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8132 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C5736737?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919630 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8133 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919631 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8134 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/7zAUK4vtEfJHhXqF4htiIa/479b89810e7e0676a84faf06b2037aac/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -225,18 +248,18 @@ event:e009476 a schema:Event;
   schema:startDate "2026-12-18T15:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-18T14:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919632;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919633;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919634;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8135;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8136;
+  schema:image _:6a35fdf51db54e4780ca931123804c8137;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e009476> .
 
-_:e79ea7a0cbd641c891ac667fa13b919632 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8135 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C55D6707?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919633 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8136 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919634 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8137 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/1Klyk4kbZsvaGg8pJR3pvz/4c0c620d797a37f6b7c1db85c4249ede/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -248,18 +271,18 @@ event:e009475 a schema:Event;
   schema:startDate "2026-12-18T11:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-18T10:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919635;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919636;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919637;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8138;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8139;
+  schema:image _:6a35fdf51db54e4780ca931123804c8140;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e009475> .
 
-_:e79ea7a0cbd641c891ac667fa13b919635 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8138 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C55366CE?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919636 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8139 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919637 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8140 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/1yjpm2cu2ID0ULG5neGQFM/a71c8e15c820a058f23ff647cb564728/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -271,18 +294,18 @@ event:e009474 a schema:Event;
   schema:startDate "2026-12-17T19:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-17T18:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919638;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919639;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919640;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8141;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8142;
+  schema:image _:6a35fdf51db54e4780ca931123804c8143;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e009474> .
 
-_:e79ea7a0cbd641c891ac667fa13b919638 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8141 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C5686712?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919639 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8142 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919640 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8143 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/JUM73hOTdC2SAQ6ybI3Rm/63a2c77316661758b8dd10021e262cfc/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -294,21 +317,21 @@ event:e009369 a schema:Event;
   schema:startDate "2027-05-12T20:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-05-12T19:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919641;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919642;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919643;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8144;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8145;
+  schema:image _:6a35fdf51db54e4780ca931123804c8146;
   schema:keywords "Folk", "Latin";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/hermanos-gutierrez?code=e009369> .
 
-_:e79ea7a0cbd641c891ac667fa13b919641 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8144 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/3100655D9E858B5B?did=eko&lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919642 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8145 a schema:PerformingGroup;
   schema:name "Hermanos Gutiérrez";
   schema:sameAs <https://www.youtube.com/embed/NBS1lI3U4E>, <https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV> .
 
-_:e79ea7a0cbd641c891ac667fa13b919643 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8146 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/2Xpyd2Byu3lu0qTrFy0Dc1/06dc90de5e14d4d5d4da1ccb7cb89348/hermanos_gutierrez_2027.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -320,32 +343,32 @@ event:e009327 a schema:Event;
   schema:startDate "2027-06-26T20:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-06-26T19:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919644;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919645, _:e79ea7a0cbd641c891ac667fa13b919647;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919646;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8147;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8148, _:6a35fdf51db54e4780ca931123804c8150;
+  schema:image _:6a35fdf51db54e4780ca931123804c8149;
   schema:keywords "Electronic", "Pop";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/slayyyter?code=e009327> .
 
-_:e79ea7a0cbd641c891ac667fa13b919644 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8147 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006555DEB7BFBF?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919645 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8148 a schema:PerformingGroup;
   schema:name "Slayyyter";
   schema:sameAs <https://www.youtube.com/embed/fPA28AfG-JY>, <https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC> .
 
-_:e79ea7a0cbd641c891ac667fa13b919646 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8149 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/32ij5RnE0tWRPhZVn9szGS/3d93bf449db88b8677e5a4fb7c370a92/slayyyter_2027.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
   schema:disambiguatingDescription "Image of Slayyyter, sourced from evenko.ca";
   schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
 
-_:e79ea7a0cbd641c891ac667fa13b919647 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c8150 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919648 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8151 .
 
-_:e79ea7a0cbd641c891ac667fa13b919648 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8151 a schema:PerformingGroup;
   schema:name "The Dare";
   schema:sameAs <https://www.youtube.com/embed/oEMy1cPYbQ4>, <https://open.spotify.com/artist/2mqiqsaX4LzFnUP7PmHGAb> .
 
@@ -354,21 +377,21 @@ event:e009291 a schema:Event;
   schema:startDate "2027-02-04T20:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2027-02-04T19:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919649;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919650;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919651;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8152;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8153;
+  schema:image _:6a35fdf51db54e4780ca931123804c8154;
   schema:keywords "Hip-Hop", "Rap", "R&B";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/soolking?code=e009291> .
 
-_:e79ea7a0cbd641c891ac667fa13b919649 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8152 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006549E0409DED?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919650 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8153 a schema:PerformingGroup;
   schema:name "Soolking";
   schema:sameAs <https://www.youtube.com/embed/CcwxHNxm2xY>, <https://open.spotify.com/artist/0GgY7hjMoGDsX8ZDe2mwds> .
 
-_:e79ea7a0cbd641c891ac667fa13b919651 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8154 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/6HFf6celxgbP7kEBos5StI/bf371ccdb6907292bc88edbdc7a236aa/Soolking.png>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -380,41 +403,41 @@ event:e009242 a schema:Event;
   schema:startDate "2027-07-28T19:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-07-28T18:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919652;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919653, _:e79ea7a0cbd641c891ac667fa13b919655,
-    _:e79ea7a0cbd641c891ac667fa13b919657;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919654;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8155;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8156, _:6a35fdf51db54e4780ca931123804c8158,
+    _:6a35fdf51db54e4780ca931123804c8160;
+  schema:image _:6a35fdf51db54e4780ca931123804c8157;
   schema:keywords "Other", "Rock";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/greta-van-fleet?code=e009242> .
 
-_:e79ea7a0cbd641c891ac667fa13b919652 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8155 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/3100653CC94F6595?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919653 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8156 a schema:PerformingGroup;
   schema:name "Greta Van Fleet";
   schema:sameAs <https://www.youtube.com/embed/CJsfI1QVBEM>, <https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl> .
 
-_:e79ea7a0cbd641c891ac667fa13b919654 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8157 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/7ptyLLxTUZrYTP2SYcSIMX/7ca5d8b69bd9cf486ed3b4e97778a58f/Greta-Van-Fleet.png>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
   schema:disambiguatingDescription "Image of Greta Van Fleet, sourced from evenko.ca";
   schema:usageInfo <https://kg.artsdata.ca/doc/image-policy> .
 
-_:e79ea7a0cbd641c891ac667fa13b919655 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c8158 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919656 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8159 .
 
-_:e79ea7a0cbd641c891ac667fa13b919656 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8159 a schema:PerformingGroup;
   schema:name "Portugal. The Man";
   schema:sameAs <https://www.youtube.com/embed/pBkHHoOIIn8>, <https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T> .
 
-_:e79ea7a0cbd641c891ac667fa13b919657 a schema:Role;
+_:6a35fdf51db54e4780ca931123804c8160 a schema:Role;
   schema:roleName "special_guest";
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919658 .
+  schema:performer _:6a35fdf51db54e4780ca931123804c8161 .
 
-_:e79ea7a0cbd641c891ac667fa13b919658 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8161 a schema:PerformingGroup;
   schema:name " Friko" .
 
 event:e008799 a schema:Event;
@@ -422,18 +445,18 @@ event:e008799 a schema:Event;
   schema:startDate "2026-12-20T15:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-20T14:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919659;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919660;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919661;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8162;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8163;
+  schema:image _:6a35fdf51db54e4780ca931123804c8164;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e008799> .
 
-_:e79ea7a0cbd641c891ac667fa13b919659 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8162 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C565670E?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919660 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8163 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919661 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8164 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/6kwW37Z5c5IgP1C7jmuSjM/190a65196d7d62a504a14a4267eacb61/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -445,18 +468,18 @@ event:e008798 a schema:Event;
   schema:startDate "2026-12-20T11:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-20T10:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919662;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919663;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919664;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8165;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8166;
+  schema:image _:6a35fdf51db54e4780ca931123804c8167;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e008798> .
 
-_:e79ea7a0cbd641c891ac667fa13b919662 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8165 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C55A66F6?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919663 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8166 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919664 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8167 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/44wwrlSAWZPJVu2a76VwwA/c86f562f9ff5d89d64f02083cfcc01d3/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -468,18 +491,18 @@ event:e008797 a schema:Event;
   schema:startDate "2026-12-19T19:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-19T18:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919665;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919666;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919667;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8168;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8169;
+  schema:image _:6a35fdf51db54e4780ca931123804c8170;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e008797> .
 
-_:e79ea7a0cbd641c891ac667fa13b919665 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8168 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C570672A?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919666 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8169 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919667 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8170 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/wKFnYY21h6vRBtcmZRqpj/331b898a0f09c3c4363c6fe0a612b7c8/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -491,18 +514,18 @@ event:e008796 a schema:Event;
   schema:startDate "2026-12-19T15:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-19T14:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919668;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919669;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919670;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8171;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8172;
+  schema:image _:6a35fdf51db54e4780ca931123804c8173;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e008796> .
 
-_:e79ea7a0cbd641c891ac667fa13b919668 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8171 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C561670C?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919669 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8172 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919670 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8173 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/5HtcZbz5CiWfQlh604SWut/8aa2d65ef31346d54b3f57d007d5fcf7/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -514,18 +537,18 @@ event:e008795 a schema:Event;
   schema:startDate "2026-12-19T11:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-19T10:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919671;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919672;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919673;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8174;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8175;
+  schema:image _:6a35fdf51db54e4780ca931123804c8176;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e008795> .
 
-_:e79ea7a0cbd641c891ac667fa13b919671 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8174 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C55666DC?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919672 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8175 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919673 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8176 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/6pp0nb7LJ1m8BFlFEcobDk/56fdf80f6eca745b73570e8d1baaaa26/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -537,18 +560,18 @@ event:e008794 a schema:Event;
   schema:startDate "2026-12-18T19:00:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2026-12-18T18:00:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919674;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919675;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919676;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8177;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8178;
+  schema:image _:6a35fdf51db54e4780ca931123804c8179;
   schema:url <https://evenko.ca/en/events/place-bell/disney-on-ice-presents-the-magic-of-family?code=e008794> .
 
-_:e79ea7a0cbd641c891ac667fa13b919674 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8177 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064E3C56C671B?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919675 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8178 a schema:PerformingGroup;
   schema:name "Disney On Ice presents The Magic of Family " .
 
-_:e79ea7a0cbd641c891ac667fa13b919676 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8179 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/3bpKzcdNnczvZkL0bmMTjR/8762a1dce59a157cee526b11e035e860/Email_680x473_SDB__4_.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -560,21 +583,21 @@ event:e008645 a schema:Event;
   schema:startDate "2027-01-20T19:30:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2027-01-20T18:30:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919677;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919678;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919679;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8180;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8181;
+  schema:image _:6a35fdf51db54e4780ca931123804c8182;
   schema:keywords "Hip-Hop", "Rap";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/bigflo-oli?code=e008645> .
 
-_:e79ea7a0cbd641c891ac667fa13b919677 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8180 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/310064CA9AD64711?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919678 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8181 a schema:PerformingGroup;
   schema:name "Bigflo & Oli";
   schema:sameAs <https://www.youtube.com/embed/8AF-Sm8d8yk>, <https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs> .
 
-_:e79ea7a0cbd641c891ac667fa13b919679 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8182 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/3CH8naaznnUO7hGuuYfQIF/34cac5b8c7eb22972240ef50d039441b/Bigflo-_-Oli.png>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -586,21 +609,21 @@ event:e008255 a schema:Event;
   schema:startDate "2027-03-13T19:30:00.000-05:00"^^xsd:dateTime;
   schema:doorTime "2027-03-13T18:30:00.000-05:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919680;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919681;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919682;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8183;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8184;
+  schema:image _:6a35fdf51db54e4780ca931123804c8185;
   schema:keywords "Pop", "Rock";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/les-trois-accords?code=e008255> .
 
-_:e79ea7a0cbd641c891ac667fa13b919680 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8183 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/3100649EAC146BFB?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919681 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8184 a schema:PerformingGroup;
   schema:name "Les Trois Accords";
   schema:sameAs <https://www.youtube.com/embed/4E6jr8XjnEE>, <https://open.spotify.com/artist/2Xoi1HPP0Wa6nyNSYyHxgI> .
 
-_:e79ea7a0cbd641c891ac667fa13b919682 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8185 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/4AqAOACKWSqv9njwO1FHgn/16c370722de9546289d467b314713f0c/trois_accords_2027_2.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
@@ -612,21 +635,21 @@ event:e005330 a schema:Event;
   schema:startDate "2027-09-26T20:00:00.000-04:00"^^xsd:dateTime;
   schema:doorTime "2027-09-26T19:00:00.000-04:00"^^xsd:dateTime;
   schema:location <http://kg.artsdata.ca/resource/K11-240>;
-  schema:offers _:e79ea7a0cbd641c891ac667fa13b919683;
-  schema:performer _:e79ea7a0cbd641c891ac667fa13b919684;
-  schema:image _:e79ea7a0cbd641c891ac667fa13b919685;
+  schema:offers _:6a35fdf51db54e4780ca931123804c8186;
+  schema:performer _:6a35fdf51db54e4780ca931123804c8187;
+  schema:image _:6a35fdf51db54e4780ca931123804c8188;
   schema:keywords "Pop";
   schema:additionalType <http://kg.artsdata.ca/resource/MusicPerformance>;
   schema:url <https://evenko.ca/en/events/place-bell/eros-ramazzotti?code=e005330> .
 
-_:e79ea7a0cbd641c891ac667fa13b919683 a schema:Offer;
+_:6a35fdf51db54e4780ca931123804c8186 a schema:Offer;
   schema:url <https://www.ticketmaster.ca/event/31006287A2771FE5?lang=en-ca&brand=placebell> .
 
-_:e79ea7a0cbd641c891ac667fa13b919684 a schema:PerformingGroup;
+_:6a35fdf51db54e4780ca931123804c8187 a schema:PerformingGroup;
   schema:name "Eros Ramazzotti";
   schema:sameAs <https://www.youtube.com/embed/sJoXhsafAjc>, <https://open.spotify.com/artist/61J0BktHv7PuP3tjTPYXSX> .
 
-_:e79ea7a0cbd641c891ac667fa13b919685 a schema:ImageObject;
+_:6a35fdf51db54e4780ca931123804c8188 a schema:ImageObject;
   schema:url <https://images.ctfassets.net/3yxl57nu0yl4/16BZ8uWHFkptlSYo5hPkbw/e8485529f358f699e40f91473582d156/eros_ramazzotti_2025.jpg>;
   schema:copyrightNotice "© Copyright source: evenko 2024. All rights reserved."@en,
     "© Copyright source: evenko 2024. Tous droits réservés."@fr;
