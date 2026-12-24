@@ -1,0 +1,342 @@
+{
+    "venue": {
+        "id": "place_bell",
+        "name": "Place Bell",
+        "address1": "1950 Claude-Gagné Road",
+        "address2": null,
+        "address3": null,
+        "city": "Laval",
+        "country": "Canada",
+        "province": "Quebec",
+        "postal": "H7N 5H9",
+        "phone": null,
+        "fax": null,
+        "email": null,
+        "url": "",
+        "longitude": -73.721489,
+        "latitude": 45.555908
+    },
+    "events": [
+        {
+            "id": "e009341",
+            "leadin": null,
+            "name": "The Plot In You",
+            "date_tickets_visible": "2027-04-06T19:00:00.000-04:00",
+            "date_onsale": "2026-10-30T10:00:00.000-04:00",
+            "date_doors": "2027-04-06T18:00:00.000-04:00",
+            "date_showtime": "2027-04-06T19:00:00.000-04:00",
+            "url": "https://evenko.ca/en/events/place-bell/the-plot-in-you?code=e009341",
+            "url_tickets": {
+                "regular_tickets": [
+                    "https://www.ticketmaster.ca/event/31006557D705C408?lang=en-ca&brand=placebell"
+                ],
+                "premium_tickets": [],
+                "other_tickets": [],
+                "advanced_tickets": "",
+                "restaurants_ticket": [],
+                "parking_ticket": [
+                    "https://www.ticketmaster.ca/event/31006557D7AEC4C8?lang=en-ca&brand=placebell"
+                ]
+            },
+            "eventTag": "Alternative,Metal,Rock",
+            "is_free": false,
+            "is_private": false,
+            "is_music": true,
+            "is_sports": false,
+            "is_variety": false,
+            "is_humour": false,
+            "images": {
+                "large": "https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg",
+                "small": "https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg",
+                "splash": "https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg",
+                "bellcentre": "https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg",
+                "corona": null,
+                "featured": "https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg",
+                "featured_thumb": "https://images.ctfassets.net/3yxl57nu0yl4/22vOh7j0oGakCXxIhcOrZz/54d27771a44c6b7af08a95b566a60b9e/tpiy_2027.jpg"
+            },
+            "admission_age": "everyone",
+            "status": [
+                "buy_now"
+            ],
+            "presented_by": "Heavy MTL presents",
+            "artists": [
+                {
+                    "role": "main_attraction",
+                    "name": "The Plot in You",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "https://www.youtube.com/embed/sqnR8MnUD1w",
+                    "video_url": "https://www.youtube.com/embed/sqnR8MnUD1w",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": "https://open.spotify.com/artist/1cJ5tVoeAEFcZBAwSZ0CtF"
+                },
+                {
+                    "role": "special_guest",
+                    "name": "Devil Wears Prada ",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "",
+                    "video_url": "",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": ""
+                },
+                {
+                    "role": "special_guest",
+                    "name": "156/Silence",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "",
+                    "video_url": "",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": ""
+                }
+            ],
+            "tickets": {
+                "code": "regular",
+                "reference_entity_code": "tickets",
+                "values": {
+                    "label": [
+                        {
+                            "locale": "fr_CA",
+                            "channel": null,
+                            "data": "Régulier"
+                        },
+                        {
+                            "locale": "en_CA",
+                            "channel": null,
+                            "data": "Regular"
+                        }
+                    ]
+                },
+                "created": "2023-06-14T18:02:09+00:00",
+                "updated": "2023-09-18T19:22:46+00:00",
+                "regular_ticket_url": [
+                    {
+                        "locale": "fr_CA",
+                        "data": "https://www.ticketmaster.ca/event/31006557D705C408?lang=fr-ca&brand=placebell"
+                    },
+                    {
+                        "locale": "en_CA",
+                        "data": "https://www.ticketmaster.ca/event/31006557D705C408?lang=en-ca&brand=placebell"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "e009669",
+            "leadin": null,
+            "name": "Treaty Oak Revival",
+            "date_tickets_visible": "2027-04-15T19:00:00.000-04:00",
+            "date_onsale": "2026-12-11T10:00:00.000-05:00",
+            "date_doors": "2027-04-15T18:00:00.000-04:00",
+            "date_showtime": "2027-04-15T19:00:00.000-04:00",
+            "url": "https://evenko.ca/en/events/place-bell/treaty-oak-revival?code=e009669",
+            "url_tickets": {
+                "regular_tickets": [
+                    "https://www.ticketmaster.ca/event/31006581E95B96C0?lang=en-ca&brand=placebell"
+                ],
+                "premium_tickets": [],
+                "other_tickets": [],
+                "advanced_tickets": "",
+                "restaurants_ticket": [],
+                "parking_ticket": [
+                    "https://www.ticketmaster.ca/event/31006583E6A6AB87?lang=en-ca&brand=placebell"
+                ]
+            },
+            "eventTag": "Country,Rock",
+            "is_free": false,
+            "is_private": false,
+            "is_music": true,
+            "is_sports": false,
+            "is_variety": false,
+            "is_humour": false,
+            "images": {
+                "large": "https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg",
+                "small": "https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg",
+                "splash": "https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg",
+                "bellcentre": "https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg",
+                "corona": null,
+                "featured": "https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg",
+                "featured_thumb": "https://images.ctfassets.net/3yxl57nu0yl4/59wPXuQ2JurulYk14rs8bu/5c25e70793f2eaffd7dd9fd5ce1f50e1/treaty_oak_revival_2027.jpg"
+            },
+            "admission_age": "everyone",
+            "status": [
+                "buy_now"
+            ],
+            "presented_by": "",
+            "artists": [
+                {
+                    "role": "main_attraction",
+                    "name": "Treaty Oak Revival",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "https://www.youtube.com/embed/n4oqo8H6UnM",
+                    "video_url": "https://www.youtube.com/embed/n4oqo8H6UnM",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV"
+                },
+                {
+                    "role": "special_guest",
+                    "name": "Avery Anna",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "https://www.youtube.com/embed/VG6vjtzTOyo",
+                    "video_url": "https://www.youtube.com/embed/VG6vjtzTOyo",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": "https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D\t"
+                },
+                {
+                    "role": "special_guest",
+                    "name": "Gannon Fremin & CCREV",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "",
+                    "video_url": "",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": ""
+                }
+            ],
+            "tickets": {
+                "code": "regular",
+                "reference_entity_code": "tickets",
+                "values": {
+                    "label": [
+                        {
+                            "locale": "fr_CA",
+                            "channel": null,
+                            "data": "Régulier"
+                        },
+                        {
+                            "locale": "en_CA",
+                            "channel": null,
+                            "data": "Regular"
+                        }
+                    ]
+                },
+                "created": "2023-06-14T18:02:09+00:00",
+                "updated": "2023-09-18T19:22:46+00:00",
+                "regular_ticket_url": [
+                    {
+                        "locale": "fr_CA",
+                        "data": "https://www.ticketmaster.ca/event/31006581E95B96C0?lang=fr-ca&brand=placebell"
+                    },
+                    {
+                        "locale": "en_CA",
+                        "data": "https://www.ticketmaster.ca/event/31006581E95B96C0?lang=en-ca&brand=placebell"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "e009429",
+            "leadin": null,
+            "name": "Megadeth",
+            "date_tickets_visible": "2027-09-14T19:00:00.000-04:00",
+            "date_onsale": "2026-11-20T10:00:00.000-05:00",
+            "date_doors": "2027-09-14T18:00:00.000-04:00",
+            "date_showtime": "2027-09-14T19:00:00.000-04:00",
+            "url": "https://evenko.ca/en/events/place-bell/megadeth?code=e009429",
+            "url_tickets": {
+                "regular_tickets": [
+                    "https://www.ticketmaster.ca/event/3100656BACAD57FE?lang=en-ca&brand=placebell"
+                ],
+                "premium_tickets": [],
+                "other_tickets": [],
+                "advanced_tickets": "",
+                "restaurants_ticket": [],
+                "parking_ticket": [
+                    "https://www.ticketmaster.ca/event/3100656BAD16585E?lang=en-ca&brand=placebell"
+                ]
+            },
+            "eventTag": "Metal",
+            "is_free": false,
+            "is_private": false,
+            "is_music": true,
+            "is_sports": false,
+            "is_variety": false,
+            "is_humour": false,
+            "images": {
+                "large": "https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg",
+                "small": "https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg",
+                "splash": "https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg",
+                "bellcentre": "https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg",
+                "corona": null,
+                "featured": "https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg",
+                "featured_thumb": "https://images.ctfassets.net/3yxl57nu0yl4/1a4yXaZT4B3UlvmgdjHKUo/5afe7e6d112cb11749477109ca78d841/megadeth_2027.jpg"
+            },
+            "admission_age": "everyone",
+            "status": [
+                "buy_now"
+            ],
+            "presented_by": "Heavy MTL presents",
+            "artists": [
+                {
+                    "role": "main_attraction",
+                    "name": "Megadeth",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "https://www.youtube.com/embed/-E4O5VlRYOY",
+                    "video_url": "https://www.youtube.com/embed/-E4O5VlRYOY",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
+                },
+                {
+                    "role": "special_guest",
+                    "name": "Anthrax and Kerry King",
+                    "website_url": "",
+                    "myspace_url": null,
+                    "facebook_url": null,
+                    "youtube_url": "",
+                    "video_url": "",
+                    "twitter_url": null,
+                    "instagram_url": null,
+                    "spotify_id": ""
+                }
+            ],
+            "tickets": {
+                "code": "regular",
+                "reference_entity_code": "tickets",
+                "values": {
+                    "label": [
+                        {
+                            "locale": "fr_CA",
+                            "channel": null,
+                            "data": "Régulier"
+                        },
+                        {
+                            "locale": "en_CA",
+                            "channel": null,
+                            "data": "Regular"
+                        }
+                    ]
+                },
+                "created": "2023-06-14T18:02:09+00:00",
+                "updated": "2023-09-18T19:22:46+00:00",
+                "regular_ticket_url": [
+                    {
+                        "locale": "fr_CA",
+                        "data": "https://www.ticketmaster.ca/event/3100656BACAD57FE?lang=fr-ca&brand=placebell"
+                    },
+                    {
+                        "locale": "en_CA",
+                        "data": "https://www.ticketmaster.ca/event/3100656BACAD57FE?lang=en-ca&brand=placebell"
+                    }
+                ]
+            }
+        }
+    ]
+}
