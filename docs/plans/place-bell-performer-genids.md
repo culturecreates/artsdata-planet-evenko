@@ -30,11 +30,17 @@ Work order: 2627-W-026 (Place Bell). Requested by Frédéric Julien on 2026-12-1
 - Add `schema:PerformingGroup` as the `rdf:type` on that IRI.
 - Edit the JSON through OntoRefine's mapping editor if possible (less error-prone than hand-editing), then export the JSON back to `ontorefine-config.json`.
 
-### Step C: Feed data assessment (1-2 h)
-- Fetch the live feed (`locale=en` and `locale=fr`) and search for `presented_by`, `first_part`, `festival`, ticket price and artist media fields in events such as the examples in the work request (Hermanos Gutiérrez, Treaty Oak Revival, The Plot in You).
-- For each field found: record the JSON path, how many events have it, and its mapping target (`schema:` property or existing Artsdata property).
-- Fields not present in the feed are dropped from scope, and the finding is reported back.
-- Price and première partie are only mapped if they appear in the feed. The request says they were "not delivered by evenko", so they may be absent.
+### Step C: Feed data assessment (done, 2026-12-24)
+Checked the live feed (`locale=en`, 52 events) for every field named in the work request:
+
+| Requested field | Found in live feed? | Finding |
+|---|---|---|
+| Presented by / festival | Presented by: yes (6 events, e.g. "Heavy MTL presents"). Festival: no | Map `presented_by` as a plain string |
+| Ticket price | No | Not in the feed (matches "not delivered by evenko"). Drop from scope |
+| Première partie (opening act) | No dedicated field | Closest match is the `special_guest` role, which is already mapped. Confirm with Frédéric whether that is sufficient |
+| Artist video and Spotify | Yes, already present | `video_url`, `youtube_url` and `spotify_id` on each artist. Already used in the mapping |
+
+Only `presented_by` is new data to map. The example fixture is `sample2.json` (three events: The Plot In You, Treaty Oak Revival, Megadeth).
 
 ### Step D: Ontology question (decision required, no code)
 - Compare MusicBrainz event-artist relationships with `schema:performer`. Propose `subPropertyOf schema:performer` if it fits.
@@ -75,5 +81,5 @@ Work order: 2627-W-026 (Place Bell). Requested by Frédéric Julien on 2026-12-1
 
 1. Updated `ontorefine-config.json` (performer genids, consolidated mappings).
 2. Updated `sample.json` fixture with guest and "Presented by" examples.
-3. Short findings note on extra feed data (Step C), added to this file.
+3. Findings on extra feed data (Step C), recorded above.
 4. Ontology proposal for Frédéric (Step D), not merged into the mapping.
